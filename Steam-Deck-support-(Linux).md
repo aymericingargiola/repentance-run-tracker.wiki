@@ -14,4 +14,4 @@ Open Isaac's folder location from steam and copy the path to the app settings th
 
 ![image](https://user-images.githubusercontent.com/49032117/192230584-c0897271-e966-4d60-9dfa-843eb1d7cf97.png)
 
-![image](https://user-images.githubusercontent.com/49032117/192230793-53d8352b-dbe6-4d32-86c6-56f78ab12d12.png)
+![image](https://user-images.githubusercontent.com/49032117/192231583-347c4ca6-5494-4c2b-b04d-4b28ebd5f195.png)
